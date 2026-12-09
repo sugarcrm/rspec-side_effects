@@ -2,8 +2,6 @@
 
 [![Gem Version](https://badge.fury.io/rb/rspec-side_effects.svg)](http://badge.fury.io/rb/rspec-side_effects)
 [![Build Status](https://github.com/sugarcrm/rspec-side_effects/actions/workflows/ci.yml/badge.svg)](https://github.com/sugarcrm/rspec-side_effects/actions/workflows/ci.yml)
-[![Code Climate](https://codeclimate.com/github/sugarcrm/rspec-side_effects/badges/gpa.svg)](https://codeclimate.com/github/sugarcrm/rspec-side_effects)
-[![Test Coverage](https://codeclimate.com/github/sugarcrm/rspec-side_effects/badges/coverage.svg)](https://codeclimate.com/github/sugarcrm/rspec-side_effects/coverage)
 [![License](http://img.shields.io/badge/license-Apache2-green.svg?style=flat)](LICENSE)
 
 [![RubyDoc](http://img.shields.io/badge/docs-rdoc.info-blue.svg)](http://rubydoc.info/gems/rspec-side_effects)
@@ -97,7 +95,6 @@ To install this gem onto your local machine, run `bundle exec rake install`. To 
 
 Links to other places on the web where this projects exists:
 
-* [Code Climate](https://codeclimate.com/github/sugarcrm/rspec-side_effects)
 * [Github](https://github.com/sugarcrm/rspec-side_effects)
 * [OpenHub](https://www.openhub.net/p/rspec-side_effects)
 * [RubyDoc](https://rubydoc.info/gems/rspec-side_effects)
@@ -111,4 +108,4 @@ See [CONTRIBUTING](CONTRIBUTING.md) for how you can contribute changes back into
 
 ## Acknowledgments
 
-Copyright 2025 [SugarCRM Inc.](http://sugarcrm.com), released under the [Apache2 License](https://www.apache.org/licenses/LICENSE-2.0.html).
+Copyright 2026 [SugarCRM Inc.](http://sugarcrm.com), released under the [Apache2 License](https://www.apache.org/licenses/LICENSE-2.0.html).

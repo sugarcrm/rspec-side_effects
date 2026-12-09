@@ -18,12 +18,12 @@ module Rspec
 
       describe('side effects', *options) do
         if block
-          # rubocop:disable Lint/RescueException, Lint/SuppressedException
+          # rubocop:disable-next Lint/RescueException, Lint/SuppressedException
           before do
             subject
           rescue Exception
           end
-          # rubocop:enable Lint/RescueException, Lint/SuppressedException
+
           example(nil, :aggregate_failures, *options, &block)
         else
           example(nil, {}) { subject }
