@@ -78,9 +78,8 @@ RSpec.describe Rspec::SideEffects do
     subject { test_class.test2 }
 
     before do
-      # rubocop:disable RSpec/ExpectInHook, RSpec/MessageSpies, RSpec/SubjectStub
+      # rubocop:disable-next RSpec/ExpectInHook, RSpec/MessageSpies, RSpec/SubjectStub
       expect(test_class).to receive(:inner_test)
-      # rubocop:enable RSpec/ExpectInHook, RSpec/MessageSpies, RSpec/SubjectStub
     end
 
     it_has_side_effects
